@@ -4,7 +4,7 @@ A recipe website with an AI assistant. Visitors can search, filter, sort and sav
 
 Course project for Web Application Development (Assignment 4), by Muhammad Anas (026, group leader) and Muhammad Hussnain (015).
 
-Live site: REPLACE_WITH_VERCEL_URL
+Live site: https://pantrypal-assignment4.vercel.app
 
 ## Features
 
@@ -32,7 +32,7 @@ Live site: REPLACE_WITH_VERCEL_URL
 | Collection | Content |
 | --- | --- |
 | `recipes` | The recipes (copied from `data/recipes.js` the first time the app runs) |
-| `saved` | Which visitor saved which recipe |
+| `saveds` | Which visitor saved which recipe |
 | `messages` | Contact form messages |
 | `chats` | Each question sent to Gemini and the answer, grouped by conversation |
 
@@ -66,13 +66,6 @@ Names only. Put the values in a local `.env` file and in Vercel's project settin
 - `GEMINI_MODEL` (optional, default `gemini-3.8-flash`)
 - `PORT` (optional, local only)
 
-## Run it locally
-
-1. Install Node.js 20 or newer.
-2. `npm install`
-3. Copy `.env.example` to `.env` and fill in your own values.
-4. `npm start` and open http://localhost:3000
-5. Optional: `npm test` runs the tests for the helper functions.
 
 ## Folder structure
 
@@ -89,10 +82,3 @@ public/              the website (HTML, CSS, JS, images)
   pages/html/forms.html  overview page linking to both student forms
 ```
 
-## Deploy on Vercel
-
-1. Push this folder to a new GitHub repository.
-2. In MongoDB Atlas, open Network Access and allow access from anywhere (`0.0.0.0/0`), because Vercel's addresses change.
-3. In Vercel, create a new project from the repository.
-4. Add the environment variables above in the project settings, then deploy.
-5. Open the live link and test Pantry Match.
