@@ -14,8 +14,8 @@ const NAV_LINKS = [
   { page: "home", label: "Home", href: "index.html" },
   { page: "recipes", label: "Recipes", href: "pages/html/recipes.html" },
   { page: "kitchen", label: "Pantry Match", href: "pages/html/ai-kitchen.html" },
+  { page: "forms", label: "Student Forms", href: "pages/html/forms.html" },
   { page: "about", label: "About", href: "pages/html/about.html" },
-  { page: "forms", label: "Student Forms", href: "pages/html/forms.html" }
 ];
 
 /*
